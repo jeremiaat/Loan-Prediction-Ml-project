@@ -43,7 +43,7 @@ Seaborn
 
 Clone the repository:
 
-git clone https://github.com/your-username/loan-eligibility-prediction.git
+git clone https://github.com/jeremiaat/loan-eligibility-prediction.git
 cd loan-eligibility-prediction
 
 
@@ -88,3 +88,4 @@ Ermias Tesfaye
 📄 License
 
 This project is open for educational and portfolio use.
+
